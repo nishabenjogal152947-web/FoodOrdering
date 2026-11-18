@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodHub - Restaurant</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+.container{
+width:900px;
+margin:auto;
+padding:20px;
+}
+
+/* Header */
+
+.header{
+background:white;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-box{
+width:300px;
+}
+
+.search-box input{
+width:100%;
+padding:10px;
+border:1px solid #ccc;
+border-radius:25px;
+}
+
+.logo{
+background:#ff6b35;
+color:white;
+padding:8px 15px;
+border-radius:6px;
+font-weight:bold;
+}
+
+.icons i{
+font-size:22px;
+margin-left:15px;
+cursor:pointer;
+}
+
+/* Restaurant */
+
+.restaurant{
+background:white;
+margin-top:20px;
+padding:20px;
+display:flex;
+gap:20px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.restaurant img{
+width:250px;
+height:180px;
+border-radius:10px;
+object-fit:cover;
+}
+
+.details h1{
+margin-bottom:10px;
+}
+
+.rating{
+color:green;
+font-weight:bold;
+margin:10px 0;
+}
+
+/* Tabs */
+
+.tabs{
+display:flex;
+justify-content:center;
+gap:50px;
+background:white;
+margin-top:20px;
+padding:15px;
+border-radius:10px;
+font-weight:bold;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.tabs span{
+cursor:pointer;
+}
+
+/* Content */
+
+.content{
+display:flex;
+margin-top:20px;
+background:white;
+border-radius:10px;
+padding:20px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.categories{
+width:220px;
+border-right:2px solid #ddd;
+padding-right:20px;
+}
+
+.categories h3{
+margin-bottom:15px;
+}
+
+.categories ul{
+list-style:none;
+}
+
+.categories li{
+padding:12px;
+margin-bottom:10px;
+background:#eee;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.categories li:hover{
+background:#ff6b35;
+color:white;
+}
+
+.items{
+flex:1;
+padding-left:25px;
+}
+
+.items h3{
+margin-bottom:20px;
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+padding:15px;
+background:#fafafa;
+border-radius:10px;
+}
+
+.item-left{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+.item img{
+width:90px;
+height:90px;
+border-radius:10px;
+object-fit:cover;
+}
+
+.item-info h4{
+margin-bottom:5px;
+}
+
+.item-info p{
+font-size:13px;
+color:gray;
+}
+
+.price{
+color:#ff6b35;
+font-weight:bold;
+margin-top:8px;
+}
+
+.add-btn{
+background:#ff6b35;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.add-btn:hover{
+background:#e55b29;
+}
+
+/* Cart Bar */
+
+.cart-bar{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:#222;
+color:white;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cart-btn{
+background:#ff6b35;
+color:white;
+padding:10px 20px;
+border-radius:5px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Header -->
+
+<div class="header">
+
+<i class="fa-solid fa-arrow-left"
+onclick="window.location.href='index.html'"></i>
+
+<div class="logo">FoodHub</div>
+
+<div class="search-box">
+<input type="text" placeholder="Search food...">
+</div>
+
+<div class="icons">
+<i class="fa-solid fa-cart-shopping"
+onclick="window.location.href='cart.html'"></i>
+
+<i class="fa-regular fa-user"></i>
+</div>
+
+</div>
+
+<!-- Restaurant Info -->
+
+<div class="restaurant">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+<div class="details">
+
+<h1>Pizza Palace</h1>
+
+<div class="rating">
+⭐ 4.5 | 30-40 Min | Free Delivery
+</div>
+
+<p>Italian • Fast Food • Beverages</p>
+
+<br>
+
+<p>
+Enjoy delicious pizzas, burgers,
+pasta, cold drinks and desserts.
+</p>
+
+</div>
+
+</div>
+
+<!-- Tabs -->
+
+<div class="tabs">
+<span>Menu</span>
+<span>Reviews</span>
+<span>Offers</span>
+<span>About</span>
+</div>
+
+<!-- Menu Content -->
+
+<div class="content">
+
+<div class="categories">
+
+<h3>Categories</h3>
+
+<ul>
+<li>All</li>
+<li>Pizza</li>
+<li>Burger</li>
+<li>Pasta</li>
+<li>Beverages</li>
+<li>Desserts</li>
+</ul>
+
+</div>
+
+<div class="items">
+
+<h3>Popular Items</h3>
+
+<div class="item">
+
+<div class="item-left">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+<div class="item-info">
+<h4>Margherita Pizza</h4>
+<p>Fresh tomato sauce & cheese</p>
+<div class="price">₹299</div>
+</div>
+
+</div>
+
+<button class="add-btn">Add +</button>
+
+</div>
+
+<div class="item">
+
+<div class="item-left">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+<div class="item-info">
+<h4>Veg Burger</h4>
+<p>Fresh vegetables with cheese</p>
+<div class="price">₹149</div>
+</div>
+
+</div>
+
+<button class="add-btn">Add +</button>
+
+</div>
+
+<div class="item">
+
+<div class="item-left">
+
+<img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb">
+
+<div class="item-info">
+<h4>Pasta Alfredo</h4>
+<p>Creamy white sauce pasta</p>
+<div class="price">₹249</div>
+</div>
+
+</div>
+
+<button class="add-btn">Add +</button>
+
+</div>
+
+<div class="item">
+
+<div class="item-left">
+
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+
+<div class="item-info">
+<h4>Cold Drink</h4>
+<p>Refreshing beverage</p>
+<div class="price">₹79</div>
+</div>
+
+</div>
+
+<button class="add-btn">Add +</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="cart-bar">
+
+<div>
+🛒 2 Items | ₹448
+</div>
+
+<a href="cart.html" class="cart-btn">
+Go To Cart
+</a>
+
+</div>
+
+</body>
+</html>
